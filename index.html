@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cody Sykes — BSN Candidate | RN-Eligible 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy:       #0a1520;
+      --navy-mid:   #102035;
+      --navy-light: #1a3255;
+      --gold:       #b8821f;
+      --gold-light: #d4a040;
+      --off-white:  #f7f5f0;
+      --lt-gray:    #eeeae3;
+      --mid-gray:   #d0ccbf;
+      --text:       #080808;
+      --text-mid:   #282828;
+      --text-light: #555;
+      --white:      #ffffff;
+      --border:     #ccc8bf;
+      --fd: 'Barlow Condensed', sans-serif;
+      --fb: 'Barlow', sans-serif;
+      --tr: 0.24s ease;
+      --max: 1160px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--fb); color: var(--text);
+      background: var(--off-white); line-height: 1.65;
+      overflow-x: hidden; -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 999;
+      height: 62px; padding: 0 48px;
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(10,21,32,0.97);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(184,130,31,0.14);
+    }
+    .nb {
+      font-family: var(--fd); font-weight: 800; font-size: 1.1rem;
+      letter-spacing: 0.13em; text-transform: uppercase;
+      color: var(--white); text-decoration: none;
+    }
+    .nb em { color: var(--gold); font-style: normal; }
+    .nl { display: flex; list-style: none; gap: 0; }
+    .nl a {
+      font-family: var(--fd); font-weight: 600; font-size: 0.7rem;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: rgba(255,255,255,0.55); text-decoration: none;
+      padding: 7px 11px; transition: var(--tr);
+    }
+    .nl a:hover { color: var(--gold); }
+    .nt { display: none; background: none; border: none; color: white; font-size: 1.4rem; cursor: pointer; }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh; padding: 100px 48px 80px;
+      background: var(--navy);
+      display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+    }
+    #hero::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, transparent 0%, var(--gold) 20%, var(--gold-light) 50%, var(--gold) 80%, transparent 100%);
+    }
+    .hg {
+      position: relative; z-index: 1; max-width: var(--max); width: 100%;
+      display: grid; grid-template-columns: 1fr 320px; gap: 80px; align-items: center;
+    }
+    .ht { display: flex; flex-direction: column; gap: 26px; }
+    .heb {
+      font-family: var(--fd); font-weight: 600; font-size: 0.72rem;
+      letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold);
+      display: flex; align-items: center; gap: 16px;
+    }
+    .heb::before { content: ''; width: 30px; height: 1px; background: var(--gold); }
+    .hn {
+      font-family: var(--fd); font-weight: 800;
+      font-size: clamp(4rem, 9vw, 8rem);
+      line-height: 0.88; letter-spacing: -0.01em;
+      color: var(--white); text-transform: uppercase;
+    }
+    .hn span { display: block; color: var(--gold); }
+    .hsub {
+      font-size: 0.95rem; color: rgba(255,255,255,0.52); font-weight: 300;
+      line-height: 1.72; max-width: 460px;
+      border-left: 2px solid var(--gold); padding-left: 18px;
+    }
+    .hstats { display: flex; gap: 36px; }
+    .hsn { font-family: var(--fd); font-weight: 800; font-size: 2.7rem; color: var(--gold); line-height: 1; }
+    .hsl { font-family: var(--fd); font-weight: 600; font-size: 0.66rem; letter-spacing: 0.13em; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-top: 4px; }
+    .hbtns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .bta {
+      font-family: var(--fd); font-weight: 700; font-size: 0.78rem;
+      letter-spacing: 0.15em; text-transform: uppercase; text-decoration: none;
+      padding: 14px 32px; background: var(--gold); color: var(--navy);
+      border: 2px solid var(--gold); transition: var(--tr);
+    }
+    .bta:hover { background: transparent; color: var(--gold); }
+    .btb {
+      font-family: var(--fd); font-weight: 600; font-size: 0.78rem;
+      letter-spacing: 0.15em; text-transform: uppercase; text-decoration: none;
+      padding: 14px 32px; background: transparent; color: rgba(255,255,255,0.65);
+      border: 1px solid rgba(255,255,255,0.2); transition: var(--tr);
+    }
+    .btb:hover { border-color: var(--gold); color: var(--gold); }
+    .hpw { position: relative; }
+    .hpf {
+      width: 100%; aspect-ratio: 3/4; position: relative;
+      background: var(--navy-light);
+    }
+    .hpf::before {
+      content: ''; position: absolute; inset: -8px;
+      border: 1px solid rgba(184,130,31,0.22); pointer-events: none; z-index: 1;
+    }
+    .hpf::after {
+      content: ''; position: absolute; bottom: -12px; right: -12px;
+      width: 56px; height: 56px; background: var(--gold); opacity: 0.1;
+    }
+    .hp { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+
+    /* ── SHARED ── */
+    section { padding: 96px 48px; }
+    .si { max-width: var(--max); margin: 0 auto; }
+    .sl {
+      font-family: var(--fd); font-weight: 600; font-size: 0.68rem;
+      letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold);
+      margin-bottom: 10px; display: flex; align-items: center; gap: 14px;
+    }
+    .sl::after { content: ''; width: 36px; height: 1px; background: var(--gold); opacity: 0.45; }
+    .st {
+      font-family: var(--fd); font-weight: 800;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      line-height: 0.95; letter-spacing: -0.01em;
+      text-transform: uppercase; color: var(--navy); margin-bottom: 52px;
+    }
+    .st-w { color: var(--white); }
+    .sec-dark { background: var(--navy); }
+    .sec-mid  { background: var(--lt-gray); }
+    .sec-wh   { background: var(--white); }
+
+    /* ── ABOUT ── */
+    #about { background: var(--white); }
+    .ag { display: grid; grid-template-columns: 1fr 340px; gap: 80px; align-items: start; }
+    .abody p { color: var(--text-mid); font-size: 1.03rem; font-weight: 400; line-height: 1.87; margin-bottom: 20px; }
+    .abody p:first-child { font-size: 1.17rem; color: var(--text); font-weight: 500; }
+    .aside { display: flex; flex-direction: column; gap: 20px; }
+    .asi { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: top; background: var(--lt-gray); display: block; }
+    .afc { border-left: 3px solid var(--gold); padding: 22px 22px 22px 20px; background: var(--off-white); }
+    .afc h4 { font-family: var(--fd); font-weight: 700; font-size: 0.9rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--navy); margin-bottom: 14px; }
+    .af { display: flex; align-items: flex-start; gap: 11px; padding: 8px 0; border-bottom: 1px solid var(--mid-gray); font-size: 0.86rem; color: var(--text-mid); line-height: 1.5; }
+    .af:last-child { border-bottom: none; }
+    .afd { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); flex-shrink: 0; margin-top: 7px; }
+
+    /* ── PHILOSOPHY ── */
+    #philosophy { background: var(--navy); position: relative; overflow: hidden; }
+    #philosophy::before { content: ''; position: absolute; top: 0; right: 0; width: 45%; height: 100%; background: linear-gradient(180deg, rgba(184,130,31,0.035) 0%, transparent 100%); pointer-events: none; }
+    .pq {
+      font-family: var(--fd); font-weight: 700;
+      font-size: clamp(1.9rem, 3.8vw, 3rem);
+      line-height: 1.08; letter-spacing: -0.005em; text-transform: uppercase;
+      color: var(--white); max-width: 860px; margin: 0 auto 52px; text-align: center; position: relative; z-index: 1;
+    }
+    .pq em { color: var(--gold); font-style: normal; }
+    .pr { border: none; border-top: 1px solid rgba(255,255,255,0.09); max-width: 860px; margin: 0 auto 52px; }
+    .pb { max-width: 760px; margin: 0 auto; display: grid; gap: 20px; position: relative; z-index: 1; }
+    .pb p { color: rgba(255,255,255,0.6); font-size: 0.99rem; line-height: 1.9; font-weight: 300; }
+
+    /* ── EDUCATION ── */
+    #education { background: var(--off-white); }
+    .dg { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px,1fr)); gap: 2px; margin-bottom: 68px; }
+    .dc { background: var(--white); padding: 26px; transition: var(--tr); border-top: 3px solid transparent; }
+    .dc:hover { border-top-color: var(--gold); }
+    .dct { font-family: var(--fd); font-weight: 600; font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .dcn { font-family: var(--fd); font-weight: 800; font-size: 1.3rem; text-transform: uppercase; color: var(--navy); line-height: 1.05; margin-bottom: 14px; }
+    .dci { font-weight: 600; color: var(--text-mid); font-size: 0.89rem; margin-bottom: 3px; }
+    .dcd { font-size: 0.81rem; color: var(--text-light); margin-bottom: 12px; }
+    .dck { display: inline-block; font-family: var(--fd); font-weight: 700; font-size: 0.67rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); background: rgba(184,130,31,0.1); padding: 4px 10px; }
+    .clhd { display: flex; align-items: baseline; gap: 20px; margin-bottom: 26px; flex-wrap: wrap; }
+    .clt { font-family: var(--fd); font-weight: 800; font-size: 2.2rem; text-transform: uppercase; color: var(--navy); line-height: 1; }
+    .clsub { font-family: var(--fd); font-weight: 700; font-size: 0.9rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--gold); }
+    .clg { display: grid; grid-template-columns: repeat(auto-fill, minmax(238px,1fr)); gap: 2px; }
+    .clc { background: var(--white); padding: 20px 22px; border-left: 3px solid transparent; transition: var(--tr); }
+    .clc:hover { border-left-color: var(--gold); }
+    .clcs { font-family: var(--fd); font-weight: 600; font-size: 0.65rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+    .clcf { font-weight: 600; color: var(--navy); font-size: 0.88rem; margin-bottom: 2px; }
+    .clcl { font-size: 0.79rem; color: var(--text-light); margin-bottom: 10px; }
+    .clch { font-family: var(--fd); font-weight: 800; font-size: 1.55rem; color: var(--navy); line-height: 1; }
+    .clch span { font-size: 0.67rem; color: var(--text-light); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; }
+    .hbar { margin-top: 46px; padding: 22px 26px; border-left: 3px solid var(--gold); background: var(--white); }
+    .hbar p { font-family: var(--fd); font-weight: 600; font-size: 1rem; text-transform: uppercase; color: var(--navy); line-height: 1.55; letter-spacing: 0.02em; }
+
+    /* ── CERTIFICATIONS ── */
+    #certifications { background: var(--white); }
+    .ccat { margin-bottom: 48px; }
+    .ccath { font-family: var(--fd); font-weight: 800; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--navy); margin-bottom: 14px; padding-bottom: 11px; border-bottom: 1px solid var(--border); }
+    .ccg { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px,1fr)); gap: 2px; }
+    .cc { background: var(--off-white); padding: 19px; transition: var(--tr); border-top: 2px solid transparent; }
+    .cc:hover { border-top-color: var(--gold); background: var(--white); }
+    .ccn { font-weight: 600; color: var(--navy); font-size: 0.89rem; margin-bottom: 5px; line-height: 1.38; }
+    .cci { font-size: 0.76rem; color: var(--text-light); margin-bottom: 7px; }
+    .cce { font-family: var(--fd); font-weight: 700; font-size: 0.7rem; letter-spacing: 0.06em; color: var(--gold); text-transform: uppercase; }
+    .cc.inv { background: var(--navy); }
+    .cc.inv:hover { background: var(--navy-light); border-top-color: var(--gold); }
+    .cc.inv .ccn { color: var(--white); }
+    .cc.inv .cci { color: rgba(255,255,255,0.48); }
+    .cc.inv .cce { color: var(--gold-light); }
+
+    /* ── OUTREACH ── */
+    #outreach { background: var(--off-white); }
+    .oci { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; padding-bottom: 76px; margin-bottom: 76px; border-bottom: 1px solid var(--border); }
+    .oci:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+    .oci.rv { direction: rtl; }
+    .oci.rv > * { direction: ltr; }
+    .oimg { width: 100%; aspect-ratio: 4/3; background: var(--lt-gray); display: block; object-fit: cover; }
+    .otag { font-family: var(--fd); font-weight: 600; font-size: 0.67rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+    .otit { font-family: var(--fd); font-weight: 800; font-size: clamp(1.5rem, 2.4vw, 2.1rem); text-transform: uppercase; color: var(--navy); line-height: 1.0; margin-bottom: 6px; }
+    .ometa { font-size: 0.79rem; color: var(--text-light); margin-bottom: 18px; }
+    .ocont p { color: var(--text-mid); font-size: 0.95rem; line-height: 1.87; margin-bottom: 15px; font-weight: 400; }
+    .ocont p em { color: var(--navy); font-style: italic; font-weight: 500; }
+
+    /* ── QSEN ── */
+    #qsen { background: var(--navy); }
+    .qlead { color: rgba(255,255,255,0.44); max-width: 600px; font-size: 0.94rem; font-weight: 300; margin-bottom: 52px; }
+    .qg { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px,1fr)); gap: 2px; }
+    .qc { background: rgba(255,255,255,0.03); border-top: 2px solid rgba(255,255,255,0.07); padding: 30px; transition: var(--tr); }
+    .qc:hover { background: rgba(255,255,255,0.06); border-top-color: var(--gold); }
+    .qcn { font-family: var(--fd); font-weight: 800; font-size: 3.4rem; color: rgba(184,130,31,0.11); line-height: 1; margin-bottom: 8px; display: block; }
+    .qct { font-family: var(--fd); font-weight: 800; font-size: 1.35rem; text-transform: uppercase; color: var(--white); margin-bottom: 14px; letter-spacing: 0.02em; }
+    .qc p { font-size: 0.87rem; color: rgba(255,255,255,0.57); line-height: 1.87; font-weight: 300; }
+    .qc p strong { color: rgba(255,255,255,0.82); font-weight: 500; }
+
+    /* ── TIMELINE ── */
+    #journey { background: var(--lt-gray); }
+    .tli-intro { color: var(--text-mid); max-width: 540px; margin-bottom: 60px; font-size: 0.95rem; }
+    .tl { position: relative; padding-left: 42px; }
+    .tl::before { content: ''; position: absolute; left: 8px; top: 12px; bottom: 12px; width: 1px; background: linear-gradient(to bottom, var(--gold) 0%, rgba(184,130,31,0.18) 100%); }
+    .tli { position: relative; padding-bottom: 44px; }
+    .tli:last-child { padding-bottom: 0; }
+    .tlid { position: absolute; left: -36px; top: 8px; width: 14px; height: 14px; background: var(--lt-gray); border: 2px solid var(--gold); }
+    .tlid.big { background: var(--gold); width: 18px; height: 18px; left: -38px; }
+    .tlidate { font-family: var(--fd); font-weight: 600; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 5px; }
+    .tlitit { font-family: var(--fd); font-weight: 800; font-size: 1.25rem; text-transform: uppercase; color: var(--navy); margin-bottom: 8px; line-height: 1.1; letter-spacing: 0.01em; }
+    .tlidesc { font-size: 0.89rem; color: var(--text-mid); line-height: 1.75; max-width: 680px; font-weight: 400; }
+    .tliaw { display: inline-block; margin-top: 11px; font-family: var(--fd); font-weight: 700; font-size: 0.69rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); background: rgba(184,130,31,0.1); padding: 5px 12px; }
+
+    /* ── AWARDS ── */
+    #awards { background: var(--white); }
+    .awg { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px,1fr)); gap: 2px; }
+    .aw { background: var(--off-white); padding: 24px; border-left: 3px solid var(--gold); transition: var(--tr); }
+    .aw:hover { background: var(--white); }
+    .awn { font-family: var(--fd); font-weight: 700; font-size: 0.98rem; text-transform: uppercase; letter-spacing: 0.02em; color: var(--navy); margin-bottom: 3px; }
+    .awc { font-size: 0.77rem; color: var(--text-light); margin-bottom: 10px; }
+    .awd { font-size: 0.85rem; color: var(--text-mid); line-height: 1.7; font-weight: 400; }
+
+    /* ── CONTACT ── */
+    #contact { background: var(--navy); }
+    .ctg { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .cti p { color: rgba(255,255,255,0.53); font-size: 0.96rem; line-height: 1.84; font-weight: 300; margin-bottom: 30px; }
+    .cl { display: flex; align-items: center; gap: 14px; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,0.07); text-decoration: none; color: rgba(255,255,255,0.68); transition: var(--tr); }
+    .cl:hover { color: var(--gold); }
+    .clm { width: 36px; height: 36px; flex-shrink: 0; border: 1px solid rgba(255,255,255,0.11); display: flex; align-items: center; justify-content: center; transition: var(--tr); }
+    .cl:hover .clm { border-color: var(--gold); }
+    .clm svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 1.5; }
+    .clmn { font-weight: 600; color: var(--white); font-size: 0.88rem; }
+    .clms { font-size: 0.72rem; color: rgba(255,255,255,0.33); margin-top: 1px; }
+    .cf { display: flex; flex-direction: column; gap: 13px; }
+    .ff label { display: block; font-family: var(--fd); font-weight: 600; font-size: 0.67rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.38); margin-bottom: 6px; }
+    .ff input, .ff textarea { width: 100%; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.11); padding: 11px 14px; color: var(--white); font-family: var(--fb); font-size: 0.92rem; transition: var(--tr); outline: none; border-radius: 0; }
+    .ff input:focus, .ff textarea:focus { border-color: var(--gold); background: rgba(255,255,255,0.06); }
+    .ff textarea { resize: vertical; min-height: 108px; }
+    .fsend { font-family: var(--fd); font-weight: 700; font-size: 0.77rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 14px 34px; background: var(--gold); color: var(--navy); border: none; cursor: pointer; transition: var(--tr); align-self: flex-start; }
+    .fsend:hover { background: var(--gold-light); }
+
+    /* ── FOOTER ── */
+    footer { background: #050b12; padding: 26px 48px; text-align: center; }
+    footer p { font-family: var(--fd); font-weight: 400; font-size: 0.76rem; letter-spacing: 0.09em; text-transform: uppercase; color: rgba(255,255,255,0.22); }
+    footer span { color: rgba(184,130,31,0.55); }
+
+    /* ── FADE ── */
+    .fi { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .fi.vis { opacity: 1; transform: none; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 940px) {
+      nav { padding: 0 20px; }
+      .nl { display: none; position: absolute; top: 62px; left: 0; right: 0; background: rgba(10,21,32,0.98); flex-direction: column; padding: 12px 20px; gap: 2px; }
+      .nl.open { display: flex; }
+      .nt { display: block; }
+      section { padding: 60px 22px; }
+      .hg { grid-template-columns: 1fr; gap: 36px; }
+      .ht { order: 1; }
+      .hpw { order: 0; max-width: 240px; margin: 0 auto; }
+      .hstats { flex-wrap: wrap; }
+      .ag { grid-template-columns: 1fr; }
+      .aside { order: -1; }
+      .asi { max-width: 190px; aspect-ratio: 3/4; margin: 0 auto; }
+      .oci, .oci.rv { grid-template-columns: 1fr; direction: ltr; gap: 28px; }
+      .ctg { grid-template-columns: 1fr; gap: 44px; }
+      .qg { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 580px) { section { padding: 48px 16px; } nav { padding: 0 14px; } }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nb">Cody <em>Sykes</em></a>
+  <ul class="nl" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#philosophy">Philosophy</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#outreach">Outreach</a></li>
+    <li><a href="#qsen">QSEN</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#awards">Awards</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nt" onclick="document.getElementById('navLinks').classList.toggle('open')">&#9776;</button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hg">
+    <div class="ht fi">
+      <div class="heb">BSN Candidate &nbsp;&middot;&nbsp; RN-Eligible 2026</div>
+      <h1 class="hn">Cody<span>Sykes</span></h1>
+      <p class="hsub">
+        U.S. Navy Veteran &nbsp;&middot;&nbsp; Emergency Department Technician<br>
+        Azusa Pacific University &nbsp;&middot;&nbsp; FNP Candidate<br>
+        Sigma Theta Tau &mdash; Iota Sigma Chapter
+      </p>
+      <div class="hstats">
+        <div><div class="hsn">10</div><div class="hsl">Years Navy</div></div>
+        <div><div class="hsn">945+</div><div class="hsl">Clinical Hrs</div></div>
+        <div><div class="hsn">3.86</div><div class="hsl">GPA</div></div>
+        <div><div class="hsn">19</div><div class="hsl">Certifications</div></div>
+      </div>
+      <div class="hbtns">
+        <a href="#about" class="bta">View Portfolio</a>
+        <a href="#contact" class="btb">Contact Me</a>
+      </div>
+    </div>
+    <div class="hpw fi" style="transition-delay:0.12s">
+      <div class="hpf">
+        <!--
+          HEADSHOT: Host photo and replace src below.
+          Google Drive direct link: https://drive.google.com/uc?id=YOUR_FILE_ID
+        -->
+        <img class="hp" src="https://i.imgur.com/JDhjnFc.jpeg" alt="Cody Sykes" onerror="this.style.display='none'">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="sec-wh">
+  <div class="si">
+    <p class="sl">Who I Am</p>
+    <h2 class="st">About Me</h2>
+    <div class="ag">
+      <div class="abody fi">
+        <p>My name is Cody Sykes, and I am a new graduate nurse from Azusa Pacific University, where I completed my Bachelor of Science in Nursing with a 3.86 GPA and membership in the Honor Society of Nursing: Sigma Theta Tau. I am currently NCLEX-eligible as of August 2026. Prior to nursing, I earned a Bachelor of Arts in Occupational Safety from Waldorf University, graduating Cum Laude, and completed two associate degrees through the Community College of the Air Force in Fire Science and Instructor of Technology and Military Science.</p>
+        <p>My path into nursing was anything but conventional &mdash; and I believe that is one of my greatest strengths. I served ten years in the United States Navy (2010&ndash;2021) as an Aviation Firefighting and Training Specialist, operating on the flight decks of nuclear-powered aircraft carriers and supervising over 100 personnel in high-stakes, fast-moving environments. I later served as a lead instructor and supervisor at a Department of Defense firefighting academy, earning the Master Training Specialist designation from Naval Education and Training Command and recognition as Sailor of the Year at Goodfellow Air Force Base in 2018.</p>
+        <p>After separating from the Navy, I transitioned into Emergency Medical Services as an EMT on an Advanced Life Support ambulance with AMR in San Bernardino County &mdash; where I discovered a deep passion for the diagnostic puzzle every patient presents. That passion led me to my current role as an Emergency Department Technician at San Antonio Regional Hospital, where a charge nurse mentor introduced me to APU&rsquo;s Entry Level Master&rsquo;s program.</p>
+        <p>Throughout my nursing education, I completed over 945 clinical hours across seven specialty areas. This e-portfolio reflects my professional development and the competencies, experiences, and values I bring to the nursing profession.</p>
+      </div>
+      <div class="aside fi" style="transition-delay:0.16s">
+        <!-- PHOTO: Replace src with hosted Sigma Theta Tau + son photo URL -->
+        <img class="asi" src="https://i.imgur.com/AmozkKM.jpeg" alt="Cody Sykes" onerror="this.style.minHeight='260px'">
+        <div class="afc">
+          <h4>At a Glance</h4>
+          <div class="af"><div class="afd"></div><span>BSN Candidate &mdash; Azusa Pacific University, July 2026</span></div>
+          <div class="af"><div class="afd"></div><span>NCLEX-Eligible August 2026 &nbsp;&middot;&nbsp; GPA: 3.86</span></div>
+          <div class="af"><div class="afd"></div><span>ED Technician &mdash; San Antonio Regional Hospital</span></div>
+          <div class="af"><div class="afd"></div><span>U.S. Navy Veteran &mdash; 10 Years of Service</span></div>
+          <div class="af"><div class="afd"></div><span>EMT &mdash; ALS Experience, AMR San Bernardino County</span></div>
+          <div class="af"><div class="afd"></div><span>Long-Term Goal: Family Nurse Practitioner (FNP)</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section id="philosophy" class="sec-dark">
+  <div class="si">
+    <p class="sl" style="color:var(--gold); justify-content:center;">Professional Philosophy</p>
+    <div class="pq fi">Every patient who walks through those doors is <em>someone&rsquo;s entire world.</em></div>
+    <hr class="pr">
+    <div class="pb fi" style="transition-delay:0.1s">
+      <p>My philosophy of nursing is rooted in a simple but profound truth: every patient who walks through those doors is someone&rsquo;s entire world. Whether they arrive frightened, in pain, or alone at their worst moment, they deserve a nurse who is fully present &mdash; clinically sharp, genuinely compassionate, and completely without judgment.</p>
+      <p>Before I ever set foot in a hospital, I spent ten years in the United States Navy fighting fires on aircraft carrier flight decks, teaching at a Department of Defense academy, and leading people in high-stakes, life-or-death environments. What medicine added to that equation was something I hadn&rsquo;t anticipated &mdash; a deep love for the diagnostic puzzle, for the complexity of the human body, and for the privilege of walking alongside someone through one of the hardest moments of their life.</p>
+      <p>I believe that holistic, patient-centered care is not a framework &mdash; it is a commitment. It means listening before acting, educating with patience, and treating every individual as a complete person, not a chief complaint. It means advocating loudly for those who cannot advocate for themselves, and approaching every clinical encounter with both evidence-based practice and genuine human empathy.</p>
+      <p>I also believe that nursing is a lifelong pursuit of knowledge. My long-term goal of practicing as a Family Nurse Practitioner reflects my commitment to growing beyond the bedside &mdash; to meet patients across the full continuum of their care. My philosophy is not just what drives my practice &mdash; it is what brought me here.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="si">
+    <p class="sl">Academic Background</p>
+    <h2 class="st">Education</h2>
+    <div class="dg fi">
+      <div class="dc">
+        <div class="dct">In Progress</div>
+        <div class="dcn">Entry Level Master&rsquo;s in Nursing (ELM)</div>
+        <div class="dci">Azusa Pacific University</div>
+        <div class="dcd">San Bernardino, CA &nbsp;&middot;&nbsp; Jan 2025&ndash;Present</div>
+        <div class="dck">BSN Expected July 2026</div>
+      </div>
+      <div class="dc">
+        <div class="dct">Bachelor of Arts &middot; 2023</div>
+        <div class="dcn">Occupational Safety &amp; Health</div>
+        <div class="dci">Waldorf University</div>
+        <div class="dcd">Forest City, IA &nbsp;&middot;&nbsp; GPA: 3.59</div>
+        <div class="dck">Cum Laude</div>
+      </div>
+      <div class="dc">
+        <div class="dct">AAS &middot; March 2018</div>
+        <div class="dcn">Fire Science</div>
+        <div class="dci">Community College of the Air Force</div>
+        <div class="dcd">Air University &mdash; Maxwell AFB, AL</div>
+      </div>
+      <div class="dc">
+        <div class="dct">AAS &middot; August 2018</div>
+        <div class="dcn">Instructor of Technology &amp; Military Science</div>
+        <div class="dci">Community College of the Air Force</div>
+        <div class="dcd">Air University &mdash; Maxwell AFB, AL</div>
+      </div>
+    </div>
+
+    <div class="fi">
+      <div class="clhd">
+        <div class="clt">Clinical Hours</div>
+        <div class="clsub">945+ Hours &nbsp;&middot;&nbsp; 7 Specialties</div>
+      </div>
+      <div class="clg">
+        <div class="clc"><div class="clcs">Critical Care</div><div class="clcf">Kaiser Permanente</div><div class="clcl">Riverside, CA</div><div class="clch">135 <span>hrs</span></div></div>
+        <div class="clc"><div class="clcs">Beginning Med-Surg</div><div class="clcf">Riverside University Health System</div><div class="clcl">Moreno Valley, CA</div><div class="clch">90 <span>hrs</span></div></div>
+        <div class="clc"><div class="clcs">Intermediate Med-Surg</div><div class="clcf">Redlands Community Hospital</div><div class="clcl">Redlands, CA</div><div class="clch">135 <span>hrs</span></div></div>
+        <div class="clc"><div class="clcs">Obstetrics</div><div class="clcf">Kaiser Permanente</div><div class="clcl">Riverside, CA</div><div class="clch">90 <span>hrs</span></div></div>
+        <div class="clc"><div class="clcs">Pediatrics</div><div class="clcf">Rady Children&rsquo;s Hospital</div><div class="clcl">San Diego, CA</div><div class="clch">90 <span>hrs</span></div></div>
+        <div class="clc"><div class="clcs">Mental Health</div><div class="clcf">Vista Pacifica Convalescent</div><div class="clcl">Riverside, CA</div><div class="clch">90 <span>hrs</span></div></div>
+        <div class="clc"><div class="clcs">Community Health</div><div class="clcf">RUHS Jurupa Valley Community Health</div><div class="clcl">Jurupa Valley, CA</div><div class="clch">135 <span>hrs</span></div></div>
+        <div class="clc"><div class="clcs">Clinical Residency</div><div class="clcf">San Antonio Regional Hospital</div><div class="clcl">Upland, CA</div><div class="clch">90 <span>hrs</span></div></div>
+      </div>
+    </div>
+
+    <div class="hbar fi" style="transition-delay:0.14s">
+      <p>Honor Society of Nursing: Sigma Theta Tau International &mdash; Iota Sigma Chapter &nbsp;&nbsp;&middot;&nbsp;&nbsp; Emergency Nurses Association (ENA) &mdash; Student Member</p>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="sec-wh">
+  <div class="si">
+    <p class="sl">Credentials</p>
+    <h2 class="st">Certifications &amp; Licensure</h2>
+
+    <div class="ccat fi">
+      <div class="ccath">Clinical Life Support</div>
+      <div class="ccg">
+        <div class="cc inv"><div class="ccn">Advanced Cardiovascular Life Support (ACLS)</div><div class="cci">American Heart Association</div><div class="cce">Expires April 2028</div></div>
+        <div class="cc inv"><div class="ccn">Pediatric Advanced Life Support (PALS)</div><div class="cci">American Heart Association</div><div class="cce">Expires April 2028</div></div>
+        <div class="cc inv"><div class="ccn">Basic Life Support (BLS)</div><div class="cci">American Heart Association</div><div class="cce">Expires April 2028</div></div>
+        <div class="cc inv"><div class="ccn">Emergency Medical Technician (EMT)</div><div class="cci">State of California &nbsp;&middot;&nbsp; NREMT #E3668462</div><div class="cce">Expires May 2028</div></div>
+        <div class="cc"><div class="ccn">RN License</div><div class="cci">California Board of Registered Nursing</div><div class="cce">NCLEX Eligible August 2026</div></div>
+      </div>
+    </div>
+
+    <div class="ccat fi">
+      <div class="ccath">Clinical Skills &amp; Training</div>
+      <div class="ccg">
+        <div class="cc"><div class="ccn">PIV 101 &mdash; Fundamentals of Peripheral IV Access</div><div class="cci">Association for Vascular Access / B. Braun</div></div>
+        <div class="cc"><div class="ccn">PIV 201 &mdash; Peripheral IV Insertion &amp; Intermediate Concepts</div><div class="cci">Association for Vascular Access / B. Braun</div></div>
+        <div class="cc"><div class="ccn">NIH Stroke Scale (NIHSS) Certification</div><div class="cci">NIH Stroke Scale International</div></div>
+        <div class="cc"><div class="ccn">TeamSTEPPS Fundamentals</div><div class="cci">AHRQ / APU School of Nursing</div></div>
+        <div class="cc"><div class="ccn">ELNEC Palliative Care &mdash; Modules 1&ndash;4</div><div class="cci">Relias / ELNEC Consortium</div></div>
+        <div class="cc"><div class="ccn">EZIZ Vaccine Training</div><div class="cci">CDPH &mdash; Vaccines for Children Program</div></div>
+        <div class="cc"><div class="ccn">SBIRT Training</div><div class="cci">Substance Use Screening &amp; Brief Intervention</div></div>
+      </div>
+    </div>
+
+    <div class="ccat fi">
+      <div class="ccath">Compliance &amp; Public Safety</div>
+      <div class="ccg">
+        <div class="cc"><div class="ccn">Bloodborne Pathogens</div><div class="cci">APU School of Nursing</div><div class="cce">2025&ndash;2026</div></div>
+        <div class="cc"><div class="ccn">Aerosol Transmissible Diseases (ATD / SARS CoV)</div><div class="cci">APU School of Nursing</div><div class="cce">2025&ndash;2026</div></div>
+        <div class="cc"><div class="ccn">HIPAA Compliance</div><div class="cci">APU School of Nursing</div><div class="cce">2025&ndash;2026</div></div>
+        <div class="cc"><div class="ccn">Workplace Violence Prevention for Nurses</div><div class="cci">APU School of Nursing</div><div class="cce">2025&ndash;2026</div></div>
+        <div class="cc"><div class="ccn">Human Trafficking Awareness</div><div class="cci">California Mandate</div></div>
+        <div class="cc"><div class="ccn">Mandated Reporter / CANRA</div><div class="cci">California Child Abuse Reporting Act</div></div>
+      </div>
+    </div>
+
+    <div class="ccat fi">
+      <div class="ccath">Military Professional</div>
+      <div class="ccg" style="max-width:430px;">
+        <div class="cc inv"><div class="ccn">Master Training Specialist</div><div class="cci">Naval Education &amp; Training Command &mdash; Signed by Rear Admiral, U.S. Navy</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUTREACH -->
+<section id="outreach">
+  <div class="si">
+    <p class="sl">Service &amp; Community</p>
+    <h2 class="st">Community Outreach</h2>
+
+<div class="oci fi" style="grid-template-columns: 1fr;">
+  <div class="ocont">
+        <div class="otag">Ongoing Community Engagement</div>
+        <h3 class="otit">The Lighthouse Food Pantry</h3>
+        <div class="ometa">Riverside, CA &nbsp;&middot;&nbsp; 12 Visits &nbsp;&middot;&nbsp; Formalized through GNRS 587, Spring 2026</div>
+        <p>The Lighthouse Food Pantry in Riverside&rsquo;s La Sierra neighborhood has been one of the most consistent and formative community experiences of my journey into healthcare. Over 12 visits &mdash; beginning prior to my formal nursing education &mdash; I have served approximately 100 community members per visit across Riverside&rsquo;s full demographic range.</p>
+        <p>What I observed was not simply food insecurity &mdash; it was the clinical manifestation of structural health inequity. My ED background had shown me the downstream consequences, but Lighthouse showed me the upstream root causes. Through public health analysis, I identified this area not as a food desert, but as a <em>food swamp</em> &mdash; where fast-food density and dollar stores dominate, driving the hunger-obesity paradox I see in the ED every shift.</p>
+      </div>
+    </div>
+
+    <div class="oci rv fi">
+      <!-- PHOTO: Replace src with Riverbed photo URL -->
+      <img class="oimg" src="https://i.imgur.com/tbrm8ua.jpeg" alt="Riverside Riverbed Clinic" onerror="this.style.minHeight='240px'">
+      <div class="ocont">
+        <div class="otag">Mobile Outreach</div>
+        <h3 class="otit">Riverside Riverbed Free Clinic</h3>
+        <div class="ometa">Riverside, CA &nbsp;&middot;&nbsp; March 2026 &nbsp;&middot;&nbsp; 2 Direct Clinical Hours</div>
+        <p>I participated in a mobile outreach event along the Riverside Riverbed, providing direct services to the unsheltered community. We distributed food and supplies and conducted informal health assessments through visual inspection and direct conversation.</p>
+        <p>This experience reinforced a core nursing competency &mdash; the ability to assess and build therapeutic rapport in a non-clinical setting. Meeting patients where they live, rather than where we work, is a skill that doesn&rsquo;t come from a textbook.</p>
+      </div>
+    </div>
+
+<div class="oci fi" style="grid-template-columns: 1fr;">
+  <div class="ocont">
+    <div class="otag">Youth &amp; Adolescent Care</div>
+    <h3 class="otit">Operation Safehouse &amp; Transitional Living Program</h3>
+    <div class="ometa">Riverside, CA &nbsp;&middot;&nbsp; April 2026 &nbsp;&middot;&nbsp; 4 Direct Clinical Hours</div>
+    <p>I conducted health assessments, vital signs, and medical history reviews for adolescents and young adults aged 18&ndash;21 in transitional housing. I anticipated guardedness &mdash; instead I found remarkable resilience.</p>
+    <p>One 19-year-old had navigated significant family trauma and emerged with clear goals, legal self-advocacy skills, and strong coping mechanisms. I have always believed that pressure creates diamonds, but witnessing it that closely in someone that young was genuinely moving.</p>
+  </div>
+</div>
+
+    <div class="oci rv fi">
+      <!-- PHOTO: Replace src with RUHS clinical group photo URL -->
+      <img class="oimg" src="https://i.imgur.com/64gUerQ.jpeg" alt="RUHS Jurupa Valley" onerror="this.style.minHeight='240px'">
+      <div class="ocont">
+        <div class="otag">Community Primary Care</div>
+        <h3 class="otit">RUHS Jurupa Valley Community Health Center</h3>
+        <div class="ometa">Jurupa Valley, CA &nbsp;&middot;&nbsp; Jan&ndash;Feb 2026 &nbsp;&middot;&nbsp; 78 Direct Clinical Hours</div>
+        <p>Over seven weeks, I worked alongside providers serving a predominantly low-income, underinsured, and immigrant population across general medicine, pediatrics, and women&rsquo;s health.</p>
+        <p>This rotation gave me sustained, longitudinal exposure to community-based primary care &mdash; a fundamentally different care model from the ED, deepening my understanding of preventive medicine, care continuity, and the social determinants that shape every patient encounter.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QSEN -->
+<section id="qsen" class="sec-dark">
+  <div class="si">
+    <p class="sl" style="color:var(--gold);">Academic Standards</p>
+    <h2 class="st st-w">BSN / QSEN Competencies</h2>
+    <p class="qlead">The six Quality and Safety Education for Nurses competencies, demonstrated through clinical practice, coursework, and professional experience throughout my nursing education at Azusa Pacific University.</p>
+    <div class="qg">
+
+      <div class="qc fi">
+        <span class="qcn">01</span>
+        <h3 class="qct">Patient-Centered Care</h3>
+        <p>At Operation Safehouse, I recognized that a formal assessment approach would shut down communication entirely. I shifted to a conversational style &mdash; asking about goals and interests, closing each encounter on something hopeful. <strong>That pivot was a deliberate, patient-centered clinical decision.</strong> In the ED, the few seconds it takes to use someone&rsquo;s name and acknowledge what they&rsquo;re going through changes everything about how they receive care.</p>
+      </div>
+
+      <div class="qc fi">
+        <span class="qcn">02</span>
+        <h3 class="qct">Quality Improvement</h3>
+        <p>My QI project focused on reducing 30-day hospital readmissions for heart failure patients. I had already seen the problem from the other side in the ED. <strong>The QI process gave me a systematic lens for understanding why those readmissions happen</strong> and what upstream interventions prevent them. My Navy background reinforced this: after-action reviews and a culture that expects problems to be identified and corrected &mdash; not hidden.</p>
+      </div>
+
+      <div class="qc fi">
+        <span class="qcn">03</span>
+        <h3 class="qct">Safety</h3>
+        <p>Ten years on aircraft carrier flight decks built a near-instinctive orientation toward hazard identification and protocol adherence under pressure. <strong>On the flight deck, a procedural shortcut can kill someone.</strong> That mindset doesn&rsquo;t leave you. In clinical settings, I apply this through infection control, closed-loop communication, SBAR handoffs, and speaking up when something doesn&rsquo;t look right.</p>
+      </div>
+
+      <div class="qc fi">
+        <span class="qcn">04</span>
+        <h3 class="qct">Teamwork &amp; Collaboration</h3>
+        <p>I have spent the majority of my adult life in high-stakes team environments &mdash; Navy flight deck crews, ALS ambulance partnerships, and ED interdisciplinary teams. <strong>Teamwork is not a concept I learned in a classroom; it is how I have survived professionally.</strong> During my critical care rotation, real-time coordination between nurses, respiratory therapists, pharmacists, and physicians reinforced that effective collaboration requires role clarity, not just communication.</p>
+      </div>
+
+      <div class="qc fi">
+        <span class="qcn">05</span>
+        <h3 class="qct">Informatics</h3>
+        <p>As an ED Technician at San Antonio Regional Hospital, I work in Cerner daily &mdash; documenting vital signs, reviewing patient histories, tracking lab results, and communicating clinical findings to supervising RNs within the charting system. <strong>This real-world pre-clinical exposure gave me a significant advantage entering nursing education.</strong> I apply the EHR as a clinical decision support tool, reviewing medication histories and diagnostic trends before entering a room &mdash; treating informatics as a form of proactive patient assessment.</p>
+      </div>
+
+      <div class="qc fi">
+        <span class="qcn">06</span>
+        <h3 class="qct">Evidence-Based Practice</h3>
+        <p>My most applied EBP example came during community health, where I investigated pediatric nutrition and food insecurity following observations at Lighthouse. Rather than attributing what I saw to individual choices, I investigated structural factors, identified the hunger-obesity paradox, and connected findings to tools like the Hunger Vital Sign and CalFresh/WIC referral pathways. <strong>That analysis moved from observation to evidence to actionable intervention</strong> &mdash; exactly what EBP is supposed to do.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="journey" class="sec-mid">
+  <div class="si">
+    <p class="sl">My Path</p>
+    <h2 class="st">Nursing Journey</h2>
+    <p class="tli-intro">From flight deck firefighter to Family Nurse Practitioner candidate &mdash; a career built on service, discipline, and an unwavering commitment to the people I serve.</p>
+
+    <div class="tl">
+
+      <div class="tli fi">
+        <div class="tlid big"></div>
+        <div class="tlidate">November 2010</div>
+        <h3 class="tlitit">Enlisted &mdash; United States Navy</h3>
+        <p class="tlidesc">Began a decade of service as an Aviation Firefighting &amp; Training Specialist. Deployed aboard nuclear-powered aircraft carriers USS Dwight D. Eisenhower and USS Theodore Roosevelt, operating in some of the most demanding safety environments in the world.</p>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid"></div>
+        <div class="tlidate">July 2013</div>
+        <h3 class="tlitit">First Navy &amp; Marine Corps Achievement Medal</h3>
+        <p class="tlidesc">Recognized for superior performance aboard USS Dwight D. Eisenhower &mdash; training 22 sailors, qualifying 5 aircraft directors, and supporting over 1,137 aircraft elevator cycles during combat operations aboard CVN-69.</p>
+        <div class="tliaw">Navy &amp; Marine Corps Achievement Medal</div>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid big"></div>
+        <div class="tlidate">August 2017</div>
+        <h3 class="tlitit">Designated Master Training Specialist</h3>
+        <p class="tlidesc">Earned the Navy&rsquo;s Master Training Specialist designation signed by Rear Admiral M.S. White &mdash; a highly selective credential recognizing excellence in leadership, technical competence, and instructional methodology. Trained 224 students with a 98% graduation rate, delivering 544,000 training hours and managing $14 million in training assets.</p>
+        <div class="tliaw">Master Training Specialist &mdash; NETC</div>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid big"></div>
+        <div class="tlidate">2018</div>
+        <h3 class="tlitit">Sailor of the Year &mdash; CNATTU LS Goodfellow AFB</h3>
+        <p class="tlidesc">Selected as Sailor of the Year for exemplary performance, dedication, and leadership across training operations and community engagement at Goodfellow Air Force Base, Texas.</p>
+        <div class="tliaw">Sailor of the Year, 2018</div>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid big"></div>
+        <div class="tlidate">August 10, 2019</div>
+        <h3 class="tlitit">Lake Nasworthy Water Rescue</h3>
+        <p class="tlidesc">While serving at Goodfellow AFB, responded to an emergency at Lake Nasworthy where a boater&rsquo;s legs became entangled in a propeller and the man went overboard. Jumped into the lake, freed the man, and provided first aid &mdash; saving his life. Recognized with a Navy &amp; Marine Corps Commendation Medal and separately by Tom Green County Commissioners Court, signed by the county judge.</p>
+        <div class="tliaw">Commendation Medal &nbsp;&middot;&nbsp; Tom Green County Recognition</div>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid"></div>
+        <div class="tlidate">May 2016 &ndash; May 2019</div>
+        <h3 class="tlitit">Military Outstanding Volunteer Service Medal</h3>
+        <p class="tlidesc">240 documented hours of community volunteer service including AWANAS Youth Group, Western Little League, Meals for the Elderly, Adopt-A-Highway, and funeral honor details.</p>
+        <div class="tliaw">Military Outstanding Volunteer Service Medal</div>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid big"></div>
+        <div class="tlidate">July 2021</div>
+        <h3 class="tlitit">Honorably Separated from U.S. Navy</h3>
+        <p class="tlidesc">Completed ten years of service carrying four Achievement Medals, a Commendation Medal, two CCAF degrees, a Master Training Specialist designation, and Sailor of the Year recognition &mdash; transitioning to civilian life with a commitment to continued service through medicine.</p>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid"></div>
+        <div class="tlidate">June 2022 &ndash; October 2023</div>
+        <h3 class="tlitit">Emergency Medical Technician &mdash; AMR</h3>
+        <p class="tlidesc">Worked as an EMT on an Advanced Life Support ambulance in San Bernardino County with American Medical Response, responding to medical emergencies, trauma, and behavioral health calls. Discovered a deep passion for clinical medicine and the diagnostic puzzle every patient presents.</p>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid big"></div>
+        <div class="tlidate">February 2023</div>
+        <h3 class="tlitit">ED Technician &mdash; San Antonio Regional Hospital</h3>
+        <p class="tlidesc">Joined the ED team in Upland, CA. A charge nurse mentor recognized his potential and introduced him to APU&rsquo;s Entry Level Master&rsquo;s program, setting the course for the next chapter.</p>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid"></div>
+        <div class="tlidate">September 2023</div>
+        <h3 class="tlitit">Bachelor of Arts &mdash; Waldorf University</h3>
+        <p class="tlidesc">Graduated Cum Laude with a BA in Occupational Safety &amp; Health, GPA 3.59, while working full-time as an ED technician.</p>
+        <div class="tliaw">BA Occupational Safety &mdash; Cum Laude</div>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid big"></div>
+        <div class="tlidate">January 2025</div>
+        <h3 class="tlitit">Enrolled &mdash; APU Entry Level Master&rsquo;s Program</h3>
+        <p class="tlidesc">Began the accelerated nursing program at APU&rsquo;s Inland Empire campus &mdash; completing full-time coursework and 945+ clinical hours across seven specialty areas while working as an ED tech and welcoming his first child.</p>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid big"></div>
+        <div class="tlidate">2025</div>
+        <h3 class="tlitit">Inducted &mdash; Sigma Theta Tau Honor Society of Nursing</h3>
+        <p class="tlidesc">Inducted into the Iota Sigma Chapter of Sigma Theta Tau International in recognition of academic excellence and demonstrated leadership in nursing.</p>
+        <div class="tliaw">Sigma Theta Tau &mdash; Iota Sigma Chapter</div>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid"></div>
+        <div class="tlidate">April 2026</div>
+        <h3 class="tlitit">ACLS, PALS &amp; BLS Certified</h3>
+        <p class="tlidesc">Obtained Advanced Cardiovascular Life Support, Pediatric Advanced Life Support, and BLS Provider certifications ahead of licensure.</p>
+      </div>
+
+      <div class="tli fi">
+        <div class="tlid big"></div>
+        <div class="tlidate">July 2026 (Expected)</div>
+        <h3 class="tlitit">BSN Graduation &mdash; Azusa Pacific University</h3>
+        <p class="tlidesc">Expected to graduate with a Bachelor of Science in Nursing, GPA 3.86, and become NCLEX-eligible in August 2026. Next: an FNP program, and a career at the intersection of emergency medicine and advanced practice.</p>
+        <div class="tliaw">BSN &mdash; GPA 3.86 &nbsp;&middot;&nbsp; NCLEX Eligible August 2026</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section id="awards" class="sec-wh">
+  <div class="si">
+    <p class="sl">Military Recognition</p>
+    <h2 class="st">Awards &amp; Honors</h2>
+    <div class="awg">
+      <div class="aw fi">
+        <div class="awn">Navy &amp; Marine Corps Commendation Medal</div>
+        <div class="awc">April 2020 &nbsp;&middot;&nbsp; CNATTU Lemoore</div>
+        <div class="awd">Awarded for jumping into Lake Nasworthy to free a boater whose legs were entangled in a propeller &mdash; providing first aid and saving the man&rsquo;s life. Also recognized by Tom Green County Commissioners Court.</div>
+      </div>
+      <div class="aw fi">
+        <div class="awn">Sailor of the Year &mdash; 2018</div>
+        <div class="awc">CNATTU LS Goodfellow AFB, TX</div>
+        <div class="awd">Selected for sustained exemplary performance, dedication, and leadership across training operations and community service at Goodfellow AFB.</div>
+      </div>
+      <div class="aw fi">
+        <div class="awn">Master Training Specialist</div>
+        <div class="awc">August 2017 &nbsp;&middot;&nbsp; NETC / CIWT Goodfellow</div>
+        <div class="awd">Signed by Rear Admiral M.S. White. Recognized excellence in leadership, technical competence, and instructional methodology. 224 students trained, 98% graduation rate.</div>
+      </div>
+      <div class="aw fi">
+        <div class="awn">Navy &amp; Marine Corps Achievement Medal &times;4</div>
+        <div class="awc">2013, 2016, 2018, 2019</div>
+        <div class="awd">Four separate awards recognizing superior performance in aircraft firefighting, hangar bay supervision, instructor leadership, and community engagement across three naval commands.</div>
+      </div>
+      <div class="aw fi">
+        <div class="awn">Military Outstanding Volunteer Service Medal</div>
+        <div class="awc">May 2019 &nbsp;&middot;&nbsp; Goodfellow AFB</div>
+        <div class="awd">240 documented hours of community volunteer service including youth programs, senior meals, highway adoption, and funeral honor details (May 2016&ndash;May 2019).</div>
+      </div>
+      <div class="aw fi">
+        <div class="awn">Tom Green County Recognition</div>
+        <div class="awc">August 10, 2019 &nbsp;&middot;&nbsp; San Angelo, TX</div>
+        <div class="awd">Formal civilian recognition signed by Judge Stephen C. Floyd for heroic life-saving actions at Lake Nasworthy, going above and beyond the call of duty.</div>
+      </div>
+      <div class="aw fi">
+        <div class="awn">Sigma Theta Tau &mdash; Honor Society of Nursing</div>
+        <div class="awc">2025 &nbsp;&middot;&nbsp; Iota Sigma Chapter, APU</div>
+        <div class="awd">Inducted into the International Honor Society of Nursing in recognition of academic excellence and demonstrated leadership potential in the nursing profession.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec-dark">
+  <div class="si">
+    <p class="sl" style="color:var(--gold);">Get In Touch</p>
+    <h2 class="st st-w">Contact Me</h2>
+    <div class="ctg">
+      <div class="cti fi">
+        <p>I am currently seeking new graduate RN positions in emergency medicine, critical care, and acute care settings. I am passionate about patient-centered care, evidence-based practice, and building toward a long-term career as a Family Nurse Practitioner. I welcome any opportunity to connect.</p>
+        <a href="tel:9097029960" class="cl">
+          <div class="clm"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 013.08 5.18 2 2 0 015.07 3h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L9.91 10.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <div><div class="clmn">(909) 702-9960</div><div class="clms">Phone</div></div>
+        </a>
+        <a href="mailto:codysykes92@yahoo.com" class="cl">
+          <div class="clm"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><div class="clmn">codysykes92@yahoo.com</div><div class="clms">Email</div></div>
+        </a>
+        <a href="https://linkedin.com/in/cody-sykes-282392391" target="_blank" rel="noopener" class="cl">
+          <div class="clm"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+          <div><div class="clmn">LinkedIn Profile</div><div class="clms">linkedin.com/in/cody-sykes-282392391</div></div>
+        </a>
+      </div>
+      <div class="cf fi" style="transition-delay:0.12s">
+        <div class="ff"><label>Your Name</label><input type="text" placeholder="Full Name"></div>
+        <div class="ff"><label>Email Address</label><input type="email" placeholder="your@email.com"></div>
+        <div class="ff"><label>Subject</label><input type="text" placeholder="Opportunity / Inquiry / Other"></div>
+        <div class="ff"><label>Message</label><textarea placeholder="Your message..."></textarea></div>
+        <button class="fsend">Send Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2026 &nbsp;<span>Cody Sykes</span>&nbsp; &middot; BSN Candidate &middot; RN-Eligible August 2026 &middot; Azusa Pacific University</p>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('vis'); });
+  }, { threshold: 0.07, rootMargin: '0px 0px -20px 0px' });
+  document.querySelectorAll('.fi').forEach(el => obs.observe(el));
+
+  const secs = document.querySelectorAll('section[id]');
+  const links = document.querySelectorAll('.nl a');
+  window.addEventListener('scroll', () => {
+    let cur = '';
+    secs.forEach(s => { if (window.scrollY >= s.offsetTop - 80) cur = s.id; });
+    links.forEach(l => { l.style.color = l.getAttribute('href') === '#' + cur ? 'var(--gold)' : ''; });
+  });
+
+  document.querySelectorAll('.nl a').forEach(l =>
+    l.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'))
+  );
+
+  document.querySelectorAll('#hero .fi').forEach((el, i) =>
+    setTimeout(() => el.classList.add('vis'), i * 160 + 180)
+  );
+</script>
+
+</body>
+</html>
